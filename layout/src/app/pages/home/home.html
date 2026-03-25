@@ -1,0 +1,14 @@
+<main class="flex flex-col min-h-screen bg-mist-950">
+    <header class="mb-10 text-center md:text-left">
+        <h2 class="text-3xl font-extrabold text-slate-900">Bem-vindo à Aura App</h2>
+        <p class="mt-3 text-lg text-slate-600">Conheça abaixo algumas das tecnologias que utilizamos:</p>
+    </header>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <article *ngFor="let item of requisicao">
+            <div>
+                <span>{{ item.tecnologia }}</span>
+            </div>
+        </article>
+
+    </div>
+</main>
